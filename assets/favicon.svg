@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 64" fill="none">
+  <rect width="88" height="64" fill="oklch(0.075 0 0)"/>
+  <path d="M8 18H26V24H14V40H26V46H8V18Z" fill="oklch(0.97 0 0)"/>
+  <path d="M31 18H49C53.4 18 56 20.8 56 25.5C56 29.4 53.9 32 50.2 32.8L57 46H49.8L43.8 33.5H37V46H31V18ZM37 23.5V28.5H47.8C49.6 28.5 50.5 27.4 50.5 26C50.5 24.5 49.6 23.5 47.8 23.5H37Z" fill="oklch(0.97 0 0)"/>
+  <path d="M61 18H80L68 46H61.2L72.2 24H61V18Z" fill="oklch(0.545 0.212 15)"/>
+</svg>
